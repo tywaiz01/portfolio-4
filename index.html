@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulbasit Tiamiyu - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* Custom styles for exact design replication */
+        .hero-bg {
+            background: linear-gradient(135deg, #1e3a8a, #60a5fa);
+        }
+        .section-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full z-20 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-lg sm:text-xl font-bold text-gray-800">Abdulbasit Tiamiyu</h1>
+            <div class="flex items-center">
+                <button id="menuToggle" class="text-blue-600 hover:text-blue-800 md:hidden focus:outline-none">
+                    <i class="fas fa-bars text-lg"></i>
+                </button>
+                <ul id="navLinks" class="hidden md:flex md:space-x-4 md:items-center">
+                    <li><a href="#home" class="text-gray-600 hover:text-blue-600 text-sm">Home</a></li>
+                    <li><a href="#about" class="text-gray-600 hover:text-blue-600 text-sm">About</a></li>
+                    <li><a href="#education" class="text-gray-600 hover:text-blue-600 text-sm">Education</a></li>
+                    <li><a href="#experience" class="text-gray-600 hover:text-blue-600 text-sm">Experience</a></li>
+                    <li><a href="#services" class="text-gray-600 hover:text-blue-600 text-sm">Services</a></li>
+                    <li><a href="#portfolio" class="text-gray-600 hover:text-blue-600 text-sm">Portfolio</a></li>
+                    <li><a href="#blog" class="text-gray-600 hover:text-blue-600 text-sm">Blog</a></li>
+                    <li><a href="#contact" class="text-gray-600 hover:text-blue-600 text-sm">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden bg-white shadow-md md:hidden">
+            <ul class="flex flex-col items-center py-4 space-y-2">
+                <li><a href="#home" class="text-gray-600 hover:text-blue-600 text-sm">Home</a></li>
+                <li><a href="#about" class="text-gray-600 hover:text-blue-600 text-sm">About</a></li>
+                <li><a href="#education" class="text-gray-600 hover:text-blue-600 text-sm">Education</a></li>
+                <li><a href="#experience" class="text-gray-600 hover:text-blue-600 text-sm">Experience</a></li>
+                <li><a href="#services" class="text-gray-600 hover:text-blue-600 text-sm">Services</a></li>
+                <li><a href="#portfolio" class="text-gray-600 hover:text-blue-600 text-sm">Portfolio</a></li>
+                <li><a href="#blog" class="text-gray-600 hover:text-blue-600 text-sm">Blog</a></li>
+                <li><a href="#contact" class="text-gray-600 hover:text-blue-600 text-sm">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Home Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center hero-bg text-white">
+            <div class="text-center px-4 sm:px-6">
+                <img src="7.jpg" alt="Abdulbasit Tiamiyu" class="w-32 h-32 sm:w-40 sm:h-40 rounded-full border-2 border-white object-cover mx-auto mb-4 shadow-md">
+                <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-3">Hi! I'm Abdulbasit Tiamiyu</h1>
+                <p class="text-base sm:text-lg md:text-xl mb-3">A Fullstack Web Developer</p>
+                <p class="text-sm sm:text-base mb-5">I love coding. It's my field.</p>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-md font-medium hover:bg-blue-700 transition text-sm">Hire Me</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="hidden py-10 sm:py-12 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">About Me</h2>
+                <div class="flex flex-col md:flex-row items-start md:space-x-6">
+                    <div class="md:w-1/2 mb-6 md:mb-0">
+                        <p class="text-gray-600 text-sm sm:text-base">Hi! My name is Abdulbasit. I am a Web Developer, and I'm very passionate and dedicated to my work. With 10 years experience as a professional Web developer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step of the design process, from discussion and collaboration.</p>
+                    </div>
+                    <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <p><strong>Nationality:</strong> Nigerian</p>
+                        <p><strong>Website:</strong> <a href="http://www.domain.com" class="text-blue-600 hover:underline">www.domain.com</a></p>
+                        <p><strong>Degree:</strong> Software Engineering</p>
+                        <p><strong>City:</strong> Abuja, Nigeria</p>
+                        <p><strong>Age:</strong> 28</p>
+                        <p><strong>Email:</strong> <a href="mailto:info@gmail.com" class="text-blue-600 hover:underline">info@gmail.com</a></p>
+                        <p><strong>Phone:</strong> +234 810 9043 734</p>
+                        <p><strong>Freelance:</strong> Available</p>
+                    </div>
+                </div>
+                <div class="mt-6">
+                    <h3 class="text-lg font-semibold mb-3 text-center">Skills</h3>
+                    <div class="space-y-3 max-w-2xl mx-auto">
+                        <div>
+                            <p class="text-gray-700 text-sm">HTML / CSS</p>
+                            <div class="w-full bg-gray-200 rounded h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-700 text-sm">JavaScript</p>
+                            <div class="w-full bg-gray-200 rounded h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-700 text-sm">React</p>
+                            <div class="w-full bg-gray-200 rounded h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-700 text-sm">Python</p>
+                            <div class="w-full bg-gray-200 rounded h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="hidden py-10 sm:py-12 bg-gray-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">Education</h2>
+                <div class="space-y-4">
+                    <div class="bg-white p-5 rounded-md shadow-md section-card">
+                        <p class="text-gray-500 text-sm"><i class="fas fa-calendar-alt mr-1"></i>2016 - 2022</p>
+                        <h3 class="text-base font-semibold">SSCE / WASSCE Certificate</h3>
+                        <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque scelerisque diam non nisi semper, et elementum lorem ornare.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card">
+                        <p class="text-gray-500 text-sm"><i class="fas fa-calendar-alt mr-1"></i>2023 - 2026</p>
+                        <h3 class="text-base font-semibold">Studied at Alistiqama University, Kano State</h3>
+                        <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque scelerisque diam non nisi semper, et elementum lorem ornare.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card">
+                        <p class="text-gray-500 text-sm"><i class="fas fa-calendar-alt mr-1"></i>2023 - 2026</p>
+                        <h3 class="text-base font-semibold">Bachelor Degree</h3>
+                        <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque scelerisque diam non nisi semper, et elementum lorem ornare.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="hidden py-10 sm:py-12 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">Experience</h2>
+                <div class="space-y-4">
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <p class="text-gray-500 text-sm"><i class="fas fa-calendar-alt mr-1"></i>2025 - 2026</p>
+                        <h3 class="text-base font-semibold">Front-End Developer</h3>
+                        <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque scelerisque diam non nisi semper, et elementum lorem ornare.</p>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <p class="text-gray-500 text-sm"><i class="fas fa-calendar-alt mr-1"></i>2025 - 2026</p>
+                        <h3 class="text-base font-semibold">Back-End Developer</h3>
+                        <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque scelerisque diam non nisi semper, et elementum lorem ornare.</p>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <p class="text-gray-500 text-sm"><i class="fas fa-calendar-alt mr-1"></i>2025 - 2026</p>
+                        <h3 class="text-base font-semibold">Full-Stack Developer</h3>
+                        <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque scelerisque diam non nisi semper, et elementum lorem ornare.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="hidden py-10 sm:py-12 bg-gray-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">Services</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="bg-white p-5 rounded-md shadow-md section-card text-center">
+                        <i class="fas fa-paint-brush text-2xl text-blue-600 mb-3"></i>
+                        <h3 class="text-base font-semibold mb-2">Web Design</h3>
+                        <p class="text-gray-600 text-sm">Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card text-center">
+                        <i class="fas fa-camera text-2xl text-blue-600 mb-3"></i>
+                        <h3 class="text-base font-semibold mb-2">Photography</h3>
+                        <p class="text-gray-600 text-sm">Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card text-center">
+                        <i class="fas fa-code text-2xl text-blue-600 mb-3"></i>
+                        <h3 class="text-base font-semibold mb-2">Web Development</h3>
+                        <p class="text-gray-600 text-sm">Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card text-center">
+                        <i class="fas fa-video text-2xl text-blue-600 mb-3"></i>
+                        <h3 class="text-base font-semibold mb-2">Video Editing</h3>
+                        <p class="text-gray-600 text-sm">Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card text-center">
+                        <i class="fas fa-search text-2xl text-blue-600 mb-3"></i>
+                        <h3 class="text-base font-semibold mb-2">SEO Optimization</h3>
+                        <p class="text-gray-600 text-sm">Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum.</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card text-center">
+                        <i class="fas fa-pen-nib text-2xl text-blue-600 mb-3"></i>
+                        <h3 class="text-base font-semibold mb-2">Logo Design</h3>
+                        <p class="text-gray-600 text-sm">Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="hidden py-10 sm:py-12 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">Portfolio</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">The Odin Project</h3>
+                        <p class="text-gray-600 text-sm mb-3">A single page web design development that provides web development procedures for learning from beginners to advanced level.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tech:</strong> HTML, CSS</p>
+                        <a href="#" class="text-blue-600 hover:underline text-sm">View Project</a>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">The Lars Tornes Project</h3>
+                        <p class="text-gray-600 text-sm mb-3">A single web design of a personal portfolio.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tech:</strong> HTML, CSS</p>
+                        <a href="#" class="text-blue-600 hover:underline text-sm">View Project</a>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">An E-Marketing Website</h3>
+                        <p class="text-gray-600 text-sm mb-3">An E-commerce system designed for sales and purchases of items online.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+                        <a href="#" class="text-blue-600 hover:underline text-sm">View Project</a>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">A Portfolio Website</h3>
+                        <p class="text-gray-600 text-sm mb-3">A single page portfolio website project.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+                        <a href="#" class="text-blue-600 hover:underline text-sm">View Project</a>
+                    </div>
+                    <div class="bg-gray-50 p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">Lorem Ipsum Project</h3>
+                        <p class="text-gray-600 text-sm mb-3">A single page web project.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tech:</strong> HTML, CSS</p>
+                        <a href="#" class="text-blue-600 hover:underline text-sm">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="hidden py-10 sm:py-12 bg-gray-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">Latest Blog</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="bg-white p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">Responsive Web Design</h3>
+                        <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i>12 Jun 2025</p>
+                        <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tags:</strong> HTML, CSS</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">Creative Slideshow</h3>
+                        <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i>12 Jun 2025</p>
+                        <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tags:</strong> HTML, JavaScript</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-md shadow-md section-card">
+                        <h3 class="text-base font-semibold mb-2">Image Gallery Lightbox</h3>
+                        <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i>12 Jun 2025</p>
+                        <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
+                        <p class="text-gray-500 text-sm"><strong>Tags:</strong> JavaScript</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="hidden py-10 sm:py-12 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">Contact Me</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-3">
+                        <h3 class="text-base font-semibold mb-3">Get in Touch</h3>
+                        <p class="text-gray-600 text-sm"><i class="fas fa-phone mr-1"></i><strong>Call Us On:</strong> +234 8109 043 734</p>
+                        <p class="text-gray-600 text-sm"><i class="fas fa-map-marker-alt mr-1"></i><strong>Office:</strong> Codecampus, Abuja</p>
+                        <p class="text-gray-600 text-sm"><i class="fas fa-envelope mr-1"></i><strong>Email:</strong> <a href="mailto:info@gmail.com" class="text-blue-600 hover:underline">info@gmail.com</a></p>
+                    </div>
+                    <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST" class="space-y-3">
+                        <div>
+                            <label for="name" class="block text-gray-700 text-sm">Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-3 py-2 border rounded focus:outline-none focus:border-blue-600 text-sm" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 text-sm">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-3 py-2 border rounded focus:outline-none focus:border-blue-600 text-sm" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 text-sm">Message</label>
+                            <textarea id="message" name="message" class="w-full px-3 py-2 border rounded focus:outline-none focus:border-blue-600 text-sm" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-blue-600 text-white px-5 py-2 rounded font-medium hover:bg-blue-700 transition text-sm"><i class="fas fa-paper-plane mr-1"></i>Send Message</button>
+                        <p id="formMessage" class="text-green-600 text-sm hidden">Message sent successfully!</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-5">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm">&copy; 2025 Abdulbasit Tiamiyu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Navigation (show/hide sections)
+        const sections = document.querySelectorAll('main > section');
+        const navLinks = document.querySelectorAll('#navLinks a, #mobileMenu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                sections.forEach(sec => sec.classList.add('hidden'));
+                document.querySelector(this.getAttribute('href')).classList.remove('hidden');
+                // Close mobile menu on link click
+                if (window.innerWidth < 768) {
+                    mobileMenu.classList.add('hidden');
+                }
+                // Update active link
+                navLinks.forEach(l => l.classList.remove('text-blue-600', 'font-medium'));
+                this.classList.add('text-blue-600', 'font-medium');
+            });
+        });
+
+        // Show home section by default
+        document.getElementById('home').classList.remove('hidden');
+        document.querySelector('a[href="#home"]').classList.add('text-blue-600', 'font-medium');
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        const formMessage = document.getElementById('formMessage');
+        contactForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            try {
+                const response = await fetch(this.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                if (response.ok) {
+                    formMessage.classList.remove('hidden');
+                    this.reset();
+                    setTimeout(() => formMessage.classList.add('hidden'), 3000);
+                } else {
+                    alert('Error sending message. Please try again.');
+                }
+            } catch (error) {
+                alert('Network error. Please try again.');
+            }
+        });
+    </script>
+</body>
+</html>
